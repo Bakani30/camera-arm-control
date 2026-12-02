@@ -5,6 +5,7 @@
 |---|---|---|
 | GUNGUN (A) | [A-hand-to-target.md](A-hand-to-target.md) | กล้องเห็นมือ → แปลงเป็นเมตร → เขียนใบสั่ง "ปลายแขนไปตรงนี้" |
 | Parkkle (B) | [B-target-to-sim.md](B-target-to-sim.md) | อ่านใบสั่ง → ข้อต่อและท่าแขน (FK, IK) → แขนใน MuJoCo ขยับ |
+| Parkkle (B) บทลงมือ | [B-lesson-01-so101-check.md](B-lesson-01-so101-check.md) | ทำตามทีละขั้น: FK → SO-101 ใน MuJoCo → โค้ดจริงชิ้นแรก + PR |
 | หัวหน้าทีม (C) | ทั้งสองไฟล์ + [C-coach-answers.md](C-coach-answers.md) | ช่วยทั้งสองฝั่ง มีเฉลยแบบฝึก |
 
 ## ภาพรวมที่ทุกคนต้องรู้
